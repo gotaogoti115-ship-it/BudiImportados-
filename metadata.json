@@ -1,0 +1,6 @@
+{
+  "name": "DIBES IMPORTADOS",
+  "description": "E-commerce premium de camisas de futebol de clubes e seleções do mundo inteiro, com pagamento via PIX, cartão e boleto, cálculo de frete por CEP e painel administrativo completo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,147 @@
+{
+  "products": [],
+  "orders": [],
+  "coupons": [
+    {
+      "id": "cpn-bemvindo",
+      "code": "BEMVINDO10",
+      "description": "10% de desconto na primeira compra",
+      "type": "percent",
+      "value": 10,
+      "minOrderValue": 199,
+      "maxUses": 500,
+      "usedCount": 0,
+      "expiresAt": "2027-12-31",
+      "active": true
+    },
+    {
+      "id": "cpn-dibes30",
+      "code": "DIBES30",
+      "description": "R$ 30 de desconto em pedidos acima de R$ 350",
+      "type": "fixed",
+      "value": 30,
+      "minOrderValue": 350,
+      "maxUses": 200,
+      "usedCount": 0,
+      "expiresAt": "2027-12-31",
+      "active": true
+    }
+  ],
+  "banners": [
+    {
+      "id": "banner-hero-main",
+      "title": "VISTA A PAIXÃO PELO FUTEBOL.",
+      "subtitle": "As camisas dos maiores clubes e seleções do mundo estão aqui.",
+      "ctaLabel": "COMPRAR AGORA",
+      "ctaTarget": "catalog",
+      "imageUrl": "/src/assets/images/hero_dibes_campaign_1797885898401.jpg",
+      "active": true,
+      "order": 1
+    },
+    {
+      "id": "banner-european",
+      "title": "Clubes Europeus",
+      "subtitle": "Real Madrid, Barcelona, Manchester City, Liverpool, PSG e Bayern.",
+      "ctaLabel": "Explorar Europa",
+      "ctaTarget": "clubes-europeus",
+      "imageUrl": "/src/assets/images/banner_european_clubs_1797885898567.jpg",
+      "active": true,
+      "order": 2
+    },
+    {
+      "id": "banner-brazilian",
+      "title": "Clubes Brasileiros",
+      "subtitle": "Flamengo, Palmeiras, Corinthians, São Paulo e Santos.",
+      "ctaLabel": "Explorar Brasil",
+      "ctaTarget": "clubes-brasileiros",
+      "imageUrl": "/src/assets/images/banner_brazilian_passion_1797885899333.jpg",
+      "active": true,
+      "order": 3
+    },
+    {
+      "id": "banner-retro",
+      "title": "Coleção Retrô",
+      "subtitle": "Mantos históricos que marcaram gerações do futebol mundial.",
+      "ctaLabel": "Ver Clássicos",
+      "ctaTarget": "retro",
+      "imageUrl": "/src/assets/images/banner_retro_collection_1797885899388.jpg",
+      "active": true,
+      "order": 4
+    },
+    {
+      "id": "banner-player",
+      "title": "Versão Jogador",
+      "subtitle": "Tecido micro-perfurado, corte atlético e acabamento de alta performance.",
+      "ctaLabel": "Ver Versão Jogador",
+      "ctaTarget": "versao-jogador",
+      "imageUrl": "/src/assets/images/banner_player_version_1797885899308.jpg",
+      "active": true,
+      "order": 5
+    },
+    {
+      "id": "banner-national",
+      "title": "Seleções Mundiais",
+      "subtitle": "Brasil, Argentina, Portugal, França, Alemanha, Itália e Espanha.",
+      "ctaLabel": "Ver Seleções",
+      "ctaTarget": "selecoes",
+      "imageUrl": "/src/assets/images/banner_national_teams_1797885900379.jpg",
+      "active": true,
+      "order": 6
+    }
+  ],
+  "reviews": [],
+  "settings": {
+    "storeName": "DIBES IMPORTADOS",
+    "tagline": "VISTA A PAIXÃO PELO FUTEBOL.",
+    "subtitle": "As camisas dos maiores clubes e seleções do mundo estão aqui.",
+    "whatsappNumber": "5511999999999",
+    "instagramHandle": "@dibesimportados",
+    "supportEmail": "contato@dibesimportados.com.br",
+    "customDomain": "dibesimportados.com.br",
+    "originCep": "01310100",
+    "freeShippingThreshold": 399,
+    "freeShippingEnabled": true,
+    "activeGateway": "mercadopago",
+    "pixDiscountPercent": 0,
+    "maxInstallments": 12,
+    "interestFreeInstallments": 3,
+    "monthlyInterestRate": 1.99,
+    "enablePix": true,
+    "enableCreditCard": true,
+    "enableDebitCard": true,
+    "enableBoleto": true,
+    "enableDigitalWallet": true,
+    "exchangePolicy": "Você tem até 30 dias corridos após o recebimento para solicitar troca ou devolução de produtos sem uso, com etiquetas intactas e na embalagem original. Em caso de defeito de fabricação, o frete de troca é integralmente por conta da DIBES IMPORTADOS. Para iniciar sua solicitação, informe o número do pedido pelo nosso WhatsApp oficial ou e-mail de suporte.",
+    "privacyPolicy": "A DIBES IMPORTADOS respeita integralmente a LGPD (Lei nº 13.709/2018). Os dados cadastrais coletados no checkout (nome, CPF, e-mail, telefone e endereço) são utilizados exclusivamente para emissão do pedido, processamento seguro de pagamento junto ao intermediador escolhido e entrega. Nunca armazenamos números completos de cartão de crédito ou códigos de segurança em nossos servidores.",
+    "termsOfUse": "Ao realizar um pedido na DIBES IMPORTADOS, o cliente confirma a veracidade dos dados informados para entrega e faturamento. Os prazos de envio passam a contar a partir da confirmação do pagamento pelo intermediador financeiro. Ofertas, estoques por tamanho e cupons promocionais estão sujeitos à disponibilidade no momento da finalização da compra.",
+    "shippingPolicy": "Todos os pedidos são despachados com código de rastreamento enviado após a postagem. O prazo estimado varia conforme o CEP de destino e a modalidade selecionada (PAC, SEDEX ou Expresso). Pedidos acima do valor configurado de frete grátis recebem envio gratuito automaticamente na modalidade econômica.",
+    "faqs": [
+      {
+        "id": "faq-1",
+        "question": "Qual a diferença entre a Versão Torcedor e a Versão Jogador?",
+        "answer": "A Versão Torcedor possui modelagem mais confortável para o dia a dia e geralmente conta com escudo bordado. A Versão Jogador tem corte atlético mais justo ao corpo, tecido micro-perfurado ultraleve e escudo aplicado a calor, priorizando performance e leveza."
+      },
+      {
+        "id": "faq-2",
+        "question": "Como funciona o pagamento via PIX?",
+        "answer": "Ao selecionar PIX no checkout, o sistema gera o QR Code, código Copia e Cola e os dados da chave PIX com o valor exato do pedido. Quando o intermediador de pagamento (Mercado Pago, PagBank ou Pagar.me) estiver conectado, a confirmação é automática; caso contrário, você pode informar o pagamento diretamente na tela do pedido."
+      },
+      {
+        "id": "faq-3",
+        "question": "É seguro pagar com cartão de crédito na loja?",
+        "answer": "Sim. A DIBES IMPORTADOS nunca armazena números completos de cartão ou CVV. Todas as transações são processadas diretamente em ambiente criptografado do intermediador de pagamento configurado pelo administrador."
+      },
+      {
+        "id": "faq-4",
+        "question": "Como acompanho a entrega do meu pedido?",
+        "answer": "Você pode consultar o status e o código de rastreamento a qualquer momento na página \"Rastrear Pedido\" usando o número do pedido e seu e-mail ou últimos dígitos do CPF, ou solicitando suporte direto pelo WhatsApp."
+      },
+      {
+        "id": "faq-5",
+        "question": "Qual o prazo para troca de tamanho?",
+        "answer": "Você tem até 30 dias corridos após o recebimento para solicitar troca de tamanho, desde que a camisa esteja sem uso e com todas as etiquetas originais."
+      }
+    ]
+  },
+  "adminAuth": null
+}
